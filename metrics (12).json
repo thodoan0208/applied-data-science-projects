@@ -1,0 +1,10 @@
+{
+  "data": "synthetic FMCG",
+  "sales_rows": 1440,
+  "employee_month_rows": 900,
+  "kpi_rows": 36,
+  "revenue": 4904075.34,
+  "gross_margin": 0.3071132814203463,
+  "absence_rate": 0.04837765104507997,
+  "reconciliation": "passed"
+}

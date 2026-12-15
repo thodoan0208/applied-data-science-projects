@@ -1,0 +1,17 @@
+{
+  "data": "synthetic demo",
+  "train_rows": 5227,
+  "test_rows": 1985,
+  "test_cutoff": "2018-10-02",
+  "positive_rate": 0.5692695214105793,
+  "roc_auc": 0.7260239093308491,
+  "average_precision": 0.7879974952859385,
+  "brier": 0.2128537270184131,
+  "precision_top_10pct": 0.9242424242424242,
+  "shap_mean_abs_logodds": {
+    "recency": 0.20712719131858737,
+    "frequency": 0.6307878107875462,
+    "monetary": 0.0800589900982932,
+    "avg_order_value": 0.0032663657028482486
+  }
+}

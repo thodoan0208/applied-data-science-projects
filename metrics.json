@@ -1,0 +1,84 @@
+{
+  "data": "synthetic demo",
+  "engine": "sklearn",
+  "folds": [
+    {
+      "cutoff": "2025-01-26",
+      "model": "seasonal_naive",
+      "mae": 4.833333333333333,
+      "wape_pct": 26.40650406504065,
+      "mape_pct_nonzero": 28.848496766103395,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-01-26",
+      "model": "sklearn",
+      "mae": 3.464842383639862,
+      "wape_pct": 18.929870583788514,
+      "mape_pct_nonzero": 21.349732011762683,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-02-02",
+      "model": "seasonal_naive",
+      "mae": 4.5476190476190474,
+      "wape_pct": 25.123314699112136,
+      "mape_pct_nonzero": 28.18871170618608,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-02-02",
+      "model": "sklearn",
+      "mae": 3.223676883690721,
+      "wape_pct": 17.809198173628445,
+      "mape_pct_nonzero": 19.94511929724574,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-02-09",
+      "model": "seasonal_naive",
+      "mae": 4.160714285714286,
+      "wape_pct": 23.662830060934326,
+      "mape_pct_nonzero": 26.16212679500094,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-02-09",
+      "model": "sklearn",
+      "mae": 3.373369561835469,
+      "wape_pct": 19.185040162097454,
+      "mape_pct_nonzero": 23.93595175846515,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-02-16",
+      "model": "seasonal_naive",
+      "mae": 4.440476190476191,
+      "wape_pct": 25.54794520547945,
+      "mape_pct_nonzero": 29.773691136156373,
+      "zero_actual_rows": 0
+    },
+    {
+      "cutoff": "2025-02-16",
+      "model": "sklearn",
+      "mae": 3.480103612811123,
+      "wape_pct": 20.02251393672153,
+      "mape_pct_nonzero": 24.18701688006188,
+      "zero_actual_rows": 0
+    }
+  ],
+  "overall": {
+    "baseline": {
+      "mae": 4.495535714285714,
+      "wape_pct": 25.19599666388657,
+      "mape_pct_nonzero": 28.2432566008617,
+      "zero_actual_rows": 0
+    },
+    "model": {
+      "mae": 3.385498110494294,
+      "wape_pct": 18.97460158675701,
+      "mape_pct_nonzero": 22.354454986883862,
+      "zero_actual_rows": 0
+    }
+  }
+}
