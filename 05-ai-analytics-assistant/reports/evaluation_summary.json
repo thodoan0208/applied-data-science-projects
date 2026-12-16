@@ -1,0 +1,9 @@
+{
+  "cases": 24,
+  "passed": 23,
+  "supported_correct": 11,
+  "supported_total": 12,
+  "abstention_correct": 12,
+  "abstention_total": 12,
+  "note": "Hand-written development evaluation, not an independent real-user benchmark."
+}

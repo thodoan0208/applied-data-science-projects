@@ -1,0 +1,23 @@
+AI Analytics Assistant validation | 2026-12-16
+Python 3.12.16
+Synthetic daily-channel rows: 244; acquisitions: 22668
+test_ambiguous_router (test_assistant.AssistantTests.test_ambiguous_router) ... ok
+test_answer_evidence (test_assistant.AssistantTests.test_answer_evidence) ... ok
+test_audit_no_raw_prompt (test_assistant.AssistantTests.test_audit_no_raw_prompt) ... ok
+test_bad_filters (test_assistant.AssistantTests.test_bad_filters) ... ok
+test_data_reconciles (test_assistant.AssistantTests.test_data_reconciles) ... ok
+test_guardrails (test_assistant.AssistantTests.test_guardrails) ... ok
+test_independent_sql_reference (test_assistant.AssistantTests.test_independent_sql_reference) ... ok
+test_maturity_and_d0 (test_assistant.AssistantTests.test_maturity_and_d0) ... ok
+test_nlp_route (test_assistant.AssistantTests.test_nlp_route) ... ok
+test_sql_read_only (test_assistant.AssistantTests.test_sql_read_only) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.098s
+
+OK
+Synthetic daily-channel rows: 244; acquisitions: 22668
+{"cases": 24, "passed": 23, "supported_correct": 11, "supported_total": 12, "abstention_correct": 12, "abstention_total": 12, "note": "Hand-written development evaluation, not an independent real-user benchmark."}
+Mismatch: {'question': 'What is the acquired user count?', 'expected': 'acquired_users', 'actual': 'abstain', 'passed': False, 'router': '', 'status': 'abstained'}
+HTML render smoke test passed; prompt escaped. Hosted browser not tested.
+Local HTTP GET/POST smoke test passed.

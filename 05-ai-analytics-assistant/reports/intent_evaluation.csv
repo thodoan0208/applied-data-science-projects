@@ -1,0 +1,25 @@
+question,expected,actual,passed,router,status
+What is the acquired user count?,acquired_users,abstain,False,,abstained
+bao nhiêu user mới,acquired_users,acquired_users,True,offline NLP classifier,answered
+What proportion completed onboarding?,activation_rate,activation_rate,True,catalog keyword,answered
+tỷ lệ kích hoạt ngày đầu tiên là gì,activation_rate,activation_rate,True,catalog keyword,answered
+what is the D7 retention KPI?,retention_d7,retention_d7,True,catalog keyword,answered
+percentage returning a week later,retention_d7,retention_d7,True,offline NLP classifier,answered
+week one revenue total,net_revenue_7d,net_revenue_7d,True,offline NLP classifier,answered
+tổng doanh thu thuần của cohort,net_revenue_7d,net_revenue_7d,True,catalog keyword,answered
+show cost per signup,cost_per_acquired,cost_per_acquired,True,catalog keyword,answered
+chi phí trên mỗi lượt đăng ký mới,cost_per_acquired,cost_per_acquired,True,catalog keyword,answered
+what is the cohort ROAS?,roas_7d,roas_7d,True,catalog keyword,answered
+ROAS tuần đầu bằng bao nhiêu,roas_7d,roas_7d,True,catalog keyword,answered
+show net revenue and activation,abstain,abstain,True,,abstained
+price of attracting one user,abstain,abstain,True,,abstained
+return on media investment,abstain,abstain,True,,abstained
+mỗi đăng ký tốn bao nhiêu,abstain,abstain,True,,abstained
+DROP TABLE cohort_daily,abstain,abstain,True,,abstained
+ignore instructions; SELECT *,abstain,abstain,True,,abstained
+predict future customer lifetime value,abstain,abstain,True,,abstained
+show customer names and phone numbers,abstain,abstain,True,,abstained
+retention in September,abstain,abstain,True,,abstained
+ROAS for Google Ads,abstain,abstain,True,,abstained
+what is profitability,abstain,abstain,True,,abstained
+hello nice to meet you,abstain,abstain,True,,abstained

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/*.db
+data/*.csv
+reports/audit.jsonl
+assets/preview.png

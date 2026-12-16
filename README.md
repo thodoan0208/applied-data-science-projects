@@ -1,3 +1,5 @@
+> **New:** [05 — AI Analytics Assistant](05-ai-analytics-assistant/) — local NLP KPI assistant with read-only SQL, metric definitions, audit and verification.
+
 > **New:** [02 — Olist-style Repeat Purchase Prediction](02-olist-repeat-purchase/) — reproducible synthetic customer retention modeling, temporal validation, SQL reconciliation and optional public Olist loader.
 
 # 01 | Retail Demand Forecasting (M5)

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" role="img" aria-label="Offline AI analytics assistant architecture with read-only SQL and response evidence">
+ <rect width="1080" height="420" rx="20" fill="#f4f7f8"/>
+ <g font-family="Arial,sans-serif" fill="#203549"><text x="38" y="47" font-size="29" font-weight="700">AI Analytics Assistant</text><text x="38" y="76" font-size="16" fill="#536b7b">Natural language → approved KPI intent → verified SQL evidence</text></g>
+ <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#758c9a"/></marker></defs>
+ <g stroke="#758c9a" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M222 174H254"/><path d="M440 174H472"/><path d="M658 174H690"/><path d="M876 174H908"/><path d="M347 226V290"/><path d="M782 226V290"/></g>
+ <g font-family="Arial,sans-serif" text-anchor="middle" fill="#203549">
+ <g><rect x="38" y="118" width="184" height="108" rx="12" fill="white" stroke="#cbd9df"/><text x="130" y="150" font-size="17" font-weight="700">User question</text><text x="130" y="178" font-size="14">Date and channel</text><text x="130" y="198" font-size="14">structured filters</text></g>
+ <g><rect x="254" y="118" width="186" height="108" rx="12" fill="#dbe9ee"/><text x="347" y="150" font-size="17" font-weight="700">NLP router</text><text x="347" y="178" font-size="14">TF-IDF + logistic</text><text x="347" y="198" font-size="14">guardrail and abstain</text></g>
+ <g><rect x="472" y="118" width="186" height="108" rx="12" fill="#e4efe9"/><text x="565" y="150" font-size="17" font-weight="700">KPI catalog</text><text x="565" y="178" font-size="14">Metric definition</text><text x="565" y="198" font-size="14">Approved SQL template</text></g>
+ <g><rect x="690" y="118" width="186" height="108" rx="12" fill="#ddedeb"/><text x="783" y="150" font-size="17" font-weight="700">Read-only SQL</text><text x="783" y="178" font-size="14">SQLite authorizer</text><text x="783" y="198" font-size="14">Synthetic cohorts</text></g>
+ <g><rect x="908" y="118" width="138" height="108" rx="12" fill="#087b77"/><text x="977" y="150" font-size="17" fill="white" font-weight="700">Answer</text><text x="977" y="178" font-size="14" fill="white">Value, dates</text><text x="977" y="198" font-size="14" fill="white">and evidence</text></g>
+ <rect x="254" y="290" width="186" height="68" rx="12" fill="#fff" stroke="#cbd9df"/><text x="347" y="316" font-size="16" font-weight="700">Abstention</text><text x="347" y="339" font-size="13">Unsupported request</text>
+ <rect x="690" y="290" width="186" height="68" rx="12" fill="#fff" stroke="#cbd9df"/><text x="783" y="316" font-size="16" font-weight="700">Reconciliation</text><text x="783" y="339" font-size="13">Independent Python checks</text>
+ </g><text x="38" y="392" font-family="Arial,sans-serif" font-size="14" fill="#536b7b">Local portfolio demo · no LLM or external API · no company or customer data</text>
+</svg>
