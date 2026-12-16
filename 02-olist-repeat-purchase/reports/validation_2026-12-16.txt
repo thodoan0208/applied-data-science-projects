@@ -1,0 +1,41 @@
+Synthetic Olist-style validation | 2026-12-16
+Python 3.12.16
+Name: numpy
+Version: 2.3.5
+Name: pandas
+Version: 2.2.3
+Name: scikit-learn
+Version: 1.8.0
+Name: matplotlib
+Version: 3.10.8
+SYNTHETIC DEMO; not real Olist results
+Order events: 23661
+Unique customers: 11000
+Observation end (exclusive): 2018-10-01
+Selected on validation AP: hist_gradient_boosting
+
+                 model      split  rows  positives  prevalence  roc_auc  average_precision  brier  top20_count  top20_precision  top20_recall  top20_lift  chosen_on_validation
+            prevalence validation  7859        934      0.1188   0.5000             0.1188 0.1065         1572           0.1145        0.1927      0.9635                 False
+            prevalence       test  9415        991      0.1053   0.5000             0.1053 0.0973         1883           0.1004        0.1907      0.9536                 False
+              logistic validation  7859        934      0.1188   0.8873             0.5338 0.0746         1572           0.4154        0.6991      3.4953                 False
+              logistic       test  9415        991      0.1053   0.9065             0.5563 0.0641         1883           0.4036        0.7669      3.8345                 False
+hist_gradient_boosting validation  7859        934      0.1188   0.8946             0.5617 0.0715         1572           0.4307        0.7248      3.6237                  True
+hist_gradient_boosting       test  9415        991      0.1053   0.9161             0.6011 0.0590         1883           0.4121        0.7830      3.9152                  True
+test_boundary_and_population (test_pipeline.PipelineTests.test_boundary_and_population) ... ok
+test_duplicates_rejected (test_pipeline.PipelineTests.test_duplicates_rejected) ... ok
+test_future_changes_do_not_affect_features (test_pipeline.PipelineTests.test_future_changes_do_not_affect_features) ... ok
+test_label_not_feature (test_pipeline.PipelineTests.test_label_not_feature) ... ok
+test_null_customer_rejected (test_pipeline.PipelineTests.test_null_customer_rejected) ... ok
+test_observation_end_beyond_data_rejected (test_pipeline.PipelineTests.test_observation_end_beyond_data_rejected) ... ok
+test_public_loader_unmatched_customer (test_pipeline.PipelineTests.test_public_loader_unmatched_customer) ... ok
+test_public_loader_uses_unique_customer (test_pipeline.PipelineTests.test_public_loader_uses_unique_customer) ... ok
+test_score_and_tie_behavior (test_pipeline.PipelineTests.test_score_and_tie_behavior) ... ok
+test_split_label_windows_do_not_overlap (test_pipeline.PipelineTests.test_split_label_windows_do_not_overlap) ... ok
+test_sql_matches_pandas (test_pipeline.PipelineTests.test_sql_matches_pandas) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.178s
+
+OK
+
+Notebook smoke test: all five code cells executed locally (matplotlib Agg, display suppressed); hosted Colab not run.

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/olist/
+reports/public_local/
+reports/synthetic/predictions.csv
+assets/preview.png
+reports/synthetic/precision_recall_curve.csv

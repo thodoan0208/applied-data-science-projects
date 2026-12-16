@@ -1,0 +1,5 @@
+SYNTHETIC DEMO; not real Olist results
+Order events: 23661
+Unique customers: 11000
+Observation end (exclusive): 2018-10-01
+Selected on validation AP: hist_gradient_boosting

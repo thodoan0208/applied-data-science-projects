@@ -1,3 +1,5 @@
+> **New:** [02 — Olist-style Repeat Purchase Prediction](02-olist-repeat-purchase/) — reproducible synthetic customer retention modeling, temporal validation, SQL reconciliation and optional public Olist loader.
+
 # 01 | Retail Demand Forecasting (M5)
 **Decision:** replenish inventory using a 7-day SKU/store demand forecast. The prediction target is units sold, not revenue or unconstrained demand. Stockouts can censor observed demand.
 
