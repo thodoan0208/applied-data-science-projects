@@ -4,6 +4,11 @@
 
 Independent portfolio demo for Product, Growth and Analytics teams: turn a supported natural-language KPI question into a governed answer over simulated mobile-app acquisition cohorts. This is a local, offline NLP assistant, not an unrestricted Text-to-SQL LLM or production agent.
 
+
+## InsightOps AI — Agentic Analytics (in development)
+
+[Build guide and V0.1 starter](https://github.com/thodoan0208/applied-data-science-projects/blob/main/05-ai-analytics-assistant/docs/insightops_build_guide.md) — deterministic KPI period comparison using approved read-only SQL, maturity checks, evidence and abstention. 7 new local tests passed (17 total including baseline). Typed LLM tool calling and hosted deployment are planned, not implemented. Synthetic data only.
+
 ## Demo
 
 ![KPI assistant architecture](assets/architecture.svg)
