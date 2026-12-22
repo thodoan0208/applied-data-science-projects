@@ -1,4 +1,4 @@
-# AI Analytics Assistant | Giải thích khi phỏng vấn
+# AI Analytics Assistant 
 
 ## Bài giới thiệu 90 giây
 
