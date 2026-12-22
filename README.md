@@ -1,3 +1,8 @@
+
+## InsightOps AI — Agentic Analytics (in development)
+
+[Build guide and V0.1 starter](https://github.com/thodoan0208/applied-data-science-projects/blob/main/05-ai-analytics-assistant/docs/insightops_build_guide.md) — deterministic KPI period comparison using approved read-only SQL, maturity checks, evidence and abstention. 7 new local tests passed (17 total including baseline). Typed LLM tool calling and hosted deployment are planned, not implemented. Synthetic data only.
+
 > **New:** [05 — AI Analytics Assistant](05-ai-analytics-assistant/) — local NLP KPI assistant with read-only SQL, metric definitions, audit and verification.
 
 > **New:** [02 — Olist-style Repeat Purchase Prediction](02-olist-repeat-purchase/) — reproducible synthetic customer retention modeling, temporal validation, SQL reconciliation and optional public Olist loader.
