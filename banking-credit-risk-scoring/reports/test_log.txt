@@ -1,0 +1,14 @@
+test_deterministic (test_model.RiskTest.test_deterministic) ... ok
+test_duplicate (test_model.RiskTest.test_duplicate) ... ok
+test_end_to_end (test_model.RiskTest.test_end_to_end) ... ok
+test_invalid_income (test_model.RiskTest.test_invalid_income) ... ok
+test_maturity (test_model.RiskTest.test_maturity) ... ok
+test_metrics (test_model.RiskTest.test_metrics) ... ok
+test_no_outcome_feature (test_model.RiskTest.test_no_outcome_feature) ... ok
+test_psi (test_model.RiskTest.test_psi) ... ok
+test_temporal_embargo (test_model.RiskTest.test_temporal_embargo) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.913s
+
+OK

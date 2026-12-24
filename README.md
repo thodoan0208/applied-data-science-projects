@@ -30,3 +30,7 @@ The optional engines have not been executed here. Use a separate public output f
 ![Synthetic demand forecast](results/forecast.png)
 
 **Limitations:** no price/promotion features, stock availability or hierarchical reconciliation; official competition metric WRMSSE not reproduced. No tuning on held-out folds, no real-world impact claim. MAPE excludes zeros and can overemphasise low-volume SKUs.
+
+## Banking portfolio lab
+
+- [Banking Credit Risk Scoring & AI Decision Support](banking-credit-risk-scoring/README.md) — reproducible Python/SQL project using entirely synthetic banking data, with tests and dashboard preview.

@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "as_of": "2026-04-01",
+  "train_rows": 4544,
+  "validation_rows": 1523,
+  "test_rows": 2960,
+  "embargo_rows": 2973,
+  "selected_model": "logistic",
+  "test": {
+    "auc": 0.6698804780876495,
+    "gini": 0.339760956175299,
+    "ks": 0.25766268260292163,
+    "average_precision": 0.28769054778426645,
+    "brier": 0.12330107097748515,
+    "observed_rate": 0.15202702702702703,
+    "mean_pd": 0.1122805168741005
+  }
+}
